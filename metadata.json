@@ -1,0 +1,5 @@
+{
+  "name": "M.J AI",
+  "description": "A sophisticated female AI assistant with a futuristic HUD interface, capable of Hinglish conversation and task execution.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
